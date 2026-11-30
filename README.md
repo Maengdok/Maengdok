@@ -1,7 +1,7 @@
 <div align="center">
 <img alt="Saerogumi Gumiho Gif" align="center" src="./assets/gumiho.gif">
 <br>
-<sub>Source : <a href="https://youtube.com">Saerogumi</a> © Lotte Chilsung Beverage / STUDIOK110</sub>
+<sub>Source : <a href="https://www.youtube.com/watch?v=i2cJ05rSYJI">Saerogumi</a> © Lotte Chilsung Beverage / STUDIOK110</sub>
 </div>
 
 # Hi, I'm Axel 👋
